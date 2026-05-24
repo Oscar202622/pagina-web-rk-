@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sucursales | RK Grifos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="imagenes/logo-rk.jpeg" alt="Logo RK">
+      </div>
+
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sucursale.html">Sucursales</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="pais">
+        <span class="bandera">⛽</span>
+        <select class="selector-lugar" id="selectorSucursal">
+          <option value="">Elige una sucursal</option>
+          <option value="salvador">San Salvador</option>
+          <option value="urcos">Urcos</option>
+        </select>
+      </div>
+
+      <button class="buscar" id="btnBuscar">⌕</button>
+    </nav>
+  </header>
+
+  <main class="inicio">
+    <section class="inicio-texto">
+      <h1>Nuestras Sucursales</h1>
+      <p>Conoce los grifos disponibles de la empresa RK.</p>
+    </section>
+
+    <section class="galeria-grifos">
+      <div class="card-grifo">
+        <img src="imagenes/GRIFO SAN SALVADOR.jpeg" alt="Grifo San Salvador">
+        <div class="card-info">
+          <h3>San Salvador</h3>
+          <p>Ubicado en San Salvador. Atención todos los días.</p>
+        </div>
+      </div>
+
+      <div class="card-grifo">
+        <img src="imagenes/GRIFO URCOS.png" alt="Grifo Urcos">
+        <div class="card-info">
+          <h3>Urcos</h3>
+          <p>Ubicado en Urcos. Combustible de calidad.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-contenedor">
+      <div class="footer-superior">
+        <div class="footer-logo">
+          <img src="imagenes/logo-rk.jpeg" alt="Logo RK">
+        </div>
+
+        <div class="redes">
+          <a href="#">FB</a>
+          <a href="#">IG</a>
+          <a href="#">WA</a>
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="footer-final">
+        <p>© 2025 Grifos RK. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+<button class="whatsapp-flotante" onclick="enviarWhatsApp()">
+  <img src="imagenes/whatsapp.jpg" alt="WhatsApp">
+</button>
+</body>
+</html>

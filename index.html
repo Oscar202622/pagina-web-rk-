@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RK Grifos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="imagenes/logo-rk.jpeg" alt="Logo RK">
+      </div>
+
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sucursale.html">Sucursales</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="pais">
+        <span class="bandera">⛽</span>
+        <select class="selector-lugar" id="selectorSucursal">
+          <option value="">Elige una sucursal</option>
+          <option value="salvador">San Salvador</option>
+          <option value="urcos">Urcos</option>
+        </select>
+      </div>
+
+      <button class="buscar" id="btnBuscar">⌕</button>
+    </nav>
+  </header>
+
+  <main class="inicio">
+    <section class="inicio-texto">
+      <h1>Bienvenidos a Grifos RK</h1>
+      <p>Combustible de calidad, atención rápida y sucursales cerca de ti.</p>
+      <a href="sucursale.html" class="btn-hero">Ver sucursales</a>
+    </section>
+
+    <section class="galeria-grifos">
+      <div class="card-grifo">
+        <img src="imagenes/GRIFO SAN SALVADOR.jpeg" alt="Grifo San Salvador">
+        <div class="card-info">
+          <h3>Grifo San Salvador</h3>
+          <p>Atención confiable para todos nuestros clientes.</p>
+        </div>
+      </div>
+
+      <div class="card-grifo">
+        <img src="imagenes/GRIFO URCOS.png" alt="Grifo Urcos">
+        <div class="card-info">
+          <h3>Grifo Urcos</h3>
+          <p>Servicio rápido y combustible de calidad.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="footer-contenedor">
+      <div class="footer-superior">
+        <div class="footer-logo">
+          <img src="imagenes/logo-rk.jpeg" alt="Logo RK">
+        </div>
+
+        <div class="redes">
+          <a href="#">FB</a>
+          <a href="#">IG</a>
+          <a href="#">WA</a>
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="footer-grid">
+        <div class="footer-columna">
+          <h3>Empresa</h3>
+          <a href="#">Sobre nosotros</a>
+          <a href="#">Servicios</a>
+          <a href="#">Clientes</a>
+        </div>
+
+        <div class="footer-columna">
+          <h3>Sucursales</h3>
+          <a href="sucursale.html">San Salvador</a>
+          <a href="sucursale.html">Urcos</a>
+        </div>
+
+        <div class="footer-columna">
+          <h3>Servicios</h3>
+          <a href="#">Gasolina</a>
+          <a href="#">Diésel</a>
+          <a href="#">Atención al cliente</a>
+        </div>
+
+        <div class="footer-columna">
+          <h3>Contacto</h3>
+          <a href="#">Teléfono: 963 396 450</a>
+          <a href="#">Correo: oscarodriguezberna@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer-final">
+        <p>© 2025 Grifos RK. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+<button class="whatsapp-flotante" onclick="enviarWhatsApp()">
+  <img src="imagenes/whatsapp.jpg" alt="WhatsApp">
+</button>
+
+</body>
+</html>
